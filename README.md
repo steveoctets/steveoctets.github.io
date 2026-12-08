@@ -18,6 +18,8 @@ README tient lieu de documentation.
 | Agenda         | [snouhaud/omarchy-agenda](https://github.com/snouhaud/omarchy-agenda) | `omarchy plugin add https://github.com/snouhaud/omarchy-agenda.git --enable` |
 | rclone mounter | [snouhaud/rclone-mounter](https://github.com/snouhaud/rclone-mounter) | `omarchy plugin add https://github.com/snouhaud/rclone-mounter.git --enable` |
 | Obsidian Tasks | [snouhaud/obsidian-tasks](https://github.com/snouhaud/obsidian-tasks) | `omarchy plugin add https://github.com/snouhaud/obsidian-tasks.git --enable` |
+| omapop         | [snouhaud/omapop](https://github.com/snouhaud/omapop)                 | `omarchy plugin add https://github.com/snouhaud/omapop.git --enable`         |
+| Meeting recorder | [snouhaud/omarchy-meeting-rec](https://github.com/snouhaud/omarchy-meeting-rec) | `omarchy plugin add https://github.com/snouhaud/omarchy-meeting-rec.git --enable` |
 
 ## Ajouter une application
 
@@ -34,6 +36,8 @@ README tient lieu de documentation.
 2. Copier une carte de la section « Plugins Omarchy » de `index.html` et de `en/index.html`,
    la faire pointer vers le dépôt, et ajouter sa commande d'installation dans la `.note`.
 3. Ajouter une ligne au tableau des plugins.
+4. Indiquer sa version dans la ligne `plateforme` de la carte (`Omarchy · v1.2.3 · gratuit`), et la
+   mettre à jour à chaque release, dans les deux langues.
 
 `style.css` est commun à tous les sites, mais chacun en garde sa copie : un site doit
 pouvoir vivre sans l'autre.
