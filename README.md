@@ -18,7 +18,7 @@ README tient lieu de documentation.
 | Agenda         | [snouhaud/omarchy-agenda](https://github.com/snouhaud/omarchy-agenda) | `omarchy plugin add https://github.com/snouhaud/omarchy-agenda.git --enable` |
 | rclone mounter | [snouhaud/rclone-mounter](https://github.com/snouhaud/rclone-mounter) | `omarchy plugin add https://github.com/snouhaud/rclone-mounter.git --enable` |
 | Obsidian Tasks | [snouhaud/obsidian-tasks](https://github.com/snouhaud/obsidian-tasks) | `omarchy plugin add https://github.com/snouhaud/obsidian-tasks.git --enable` |
-| omapop         | [snouhaud/omapop](https://github.com/snouhaud/omapop)                 | `omarchy plugin add https://github.com/snouhaud/omapop.git --enable`         |
+| omablip         | [snouhaud/omablip](https://github.com/snouhaud/omablip)                 | `omarchy plugin add https://github.com/snouhaud/omablip.git --enable`         |
 | Meeting recorder | [snouhaud/omarchy-meeting-rec](https://github.com/snouhaud/omarchy-meeting-rec) | `omarchy plugin add https://github.com/snouhaud/omarchy-meeting-rec.git --enable` |
 
 ## Ajouter une application
